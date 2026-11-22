@@ -24,13 +24,13 @@ Method for gingerbread:
 5. Spread into a lined baking tin and bake for 30 minutes.
 
 | ![Mascarpone](/img/mascarpone.jpg){:height="100px"} | ![Cream](/img/cream.jpg){:height="100px"} | ![Icing sugar](/img/icingsugar.jpg){:height="100px"} |
-| 500 g mascarpone | 250 ml whipping cream | 180 g icing sugar |
+| 250 g mascarpone | 125 ml whipping cream | 90 g icing sugar |
 | ![Vanilla](/img/vanilla.jpg){:height="100px"} |  |  |
-| 0.5 teaspoons vanilla |  |  |
+| 0.25 teaspoons vanilla |  |  |
 
 Method for frosting:
 1. Beat together mascarpone and cream.
 2. Fold in icing sugar and vanilla.
 3. Spread over top once it has completely cooled.
 
-Recipe from: https://mykitchenstories.se/mjuk-pepparkaka-i-langpanna-med-mascarponefrosting/
+Recipe from: https://mykitchenstories.se/mjuk-pepparkaka-i-langpanna-med-mascarponefrosting/ (but halved topping!)
