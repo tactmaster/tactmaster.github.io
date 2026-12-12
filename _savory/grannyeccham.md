@@ -5,7 +5,7 @@ title: "Granny Ecc Ham"
 image: /img/grannyeccham.jpg
 ---
 
-| ![Ham](/img/ham.jpg){:height="100px"} | ![Brown sugar](/img/brown sugar.jpg){:height="100px"} | ![Bay leaf](/img/bayleaf.jpg){:height="100px"} |
+| ![Ham](/img/ham.jpg){:height="100px"} | ![Brown sugar](/img/brownsugar.jpg){:height="100px"} | ![Bay leaf](/img/bayleaf.jpg){:height="100px"} |
 | 1 uncooked ham | 1 teaspoon brown sugar | Bay leaves |
 | ![Pepper](/img/pepper.jpg){:height="100px"} |  |  |
 | Peppercorns |  |  |
