@@ -17,5 +17,5 @@ Method:
 1. Cover the ham with cold water and bring to the boil.
 2. Pour the water away.
 3. Cover with cold water again and add the brown sugar, bay leaves and pepper.
-4. Simmer gently for 1 minute for every 15 g of ham (100 minutes for a 1.5 kg ham).
+4. Simmer gently for (mass in g/15) minutes.
 5. Turn off the heat and leave for about 20 minutes before draining (longer if thicker, shorter if thinner).
