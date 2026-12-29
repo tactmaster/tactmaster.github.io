@@ -15,3 +15,5 @@ image: /img/marsbarcake.jpg
 3. Put into large, clear Ikea baking dish lined with baking parchment.
 4. Melt chocolate.
 5. Top Mars bar Krispie mixture with melted chocolate.
+
+Recipe from: https://bakingwithgranny.co.uk/recipe/tray-bake/mars-bar-slice/
